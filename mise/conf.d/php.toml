@@ -1,0 +1,6 @@
+[tools]
+php = "latest"
+"github:zephir-lang/zephir" = "latest"
+
+"npm:intelephense" = "latest"
+mago = "latest"
