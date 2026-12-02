@@ -1,0 +1,5 @@
+[tools]
+kotlin = "latest"
+
+kotlin-toolchain = "latest"
+ktlint = "latest"
