@@ -1,0 +1,5 @@
+.dotter/cache
+.dotter/cache.toml
+.dotter/local.toml
+
+fish/fish_variables

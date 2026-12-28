@@ -1,0 +1,7 @@
+[fish.files]
+"fish/conf.d" = "~/.config/fish/conf.d"
+"fish/fish_plugins" = "~/.config/fish/fish_plugins"
+"fish/functions" = "~/.config/fish/functions"
+
+[default]
+depends = [ "fish" ]
