@@ -7,5 +7,9 @@
 "ghostty/config.ghostty" = "~/.config/ghostty/config.ghostty"
 "ghostty/themes" = "~/.config/ghostty/themes"
 
+[helix.files]
+"helix/config.toml" = "~/.config/helix/config.toml"
+"helix/themes" = "~/.config/helix/themes"
+
 [default]
-depends = [ "fish", "ghostty" ]
+depends = [ "fish", "helix", "ghostty" ]

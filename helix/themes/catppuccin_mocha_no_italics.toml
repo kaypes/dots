@@ -1,0 +1,7 @@
+inherits = "catppuccin_mocha"
+
+"comment" = "overlay2"
+"variable.parameter" = "maroon"
+"keyword.control.conditional" = "mauve"
+"namespace" = "yellow"
+"markup.link.url" = { fg = "blue", modifiers = ["underlined"] }

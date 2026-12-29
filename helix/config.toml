@@ -1,0 +1,89 @@
+theme = "catppuccin_mocha_no_italics"
+
+[editor]
+bufferline = "multiple"
+cursorline = true
+color-modes = true
+completion-replace = true
+line-number = "relative"
+popup-border = "all"
+true-color = true
+
+[editor.cursor-shape]
+insert = "bar"
+normal = "block"
+select = "underline"
+
+[editor.file-picker]
+hidden = false
+
+[editor.indent-guides]
+render = true
+character = "╎"
+skip-levels = 1
+
+[editor.soft-wrap]
+enable = true
+
+[editor.inline-diagnostics]
+cursor-line = "warning"
+other-lines = "error"
+
+[editor.lsp]
+display-inlay-hints = true
+display-progress-messages = true
+
+[editor.auto-save]
+focus-lost = true
+
+[editor.statusline]
+left = ["mode", "spinner", "version-control", "file-name", "read-only-indicator", "file-modification-indicator"]
+right = ["diagnostics", "selections", "position", "file-encoding", "file-type"]
+
+[keys.normal]
+esc = ["collapse_selection", "keep_primary_selection"]
+tab = "goto_next_buffer"
+S-tab = "goto_previous_buffer"
+C-s = ":w"
+C-z = "undo"
+C-S-z = "redo"
+C-y = "redo"
+C-a = "select_all"
+C-c = "yank_to_clipboard"
+C-x = ["yank_to_clipboard", "delete_selection"]
+"C-/" = "toggle_comments"
+C-_ = "toggle_comments"
+del = "delete_selection_noyank"
+backspace = "delete_selection_noyank"
+C-q = ":q"
+A-q = ":wq"
+C-f = "search"
+C-S-f = "global_search"
+
+[keys.select]
+C-s = ":w"
+C-z = "undo"
+C-S-z = "redo"
+C-y = "redo"
+C-a = "select_all"
+C-c = ["yank_to_clipboard", "normal_mode"]
+C-x = ["yank_to_clipboard", "delete_selection", "normal_mode"]
+"C-/" = "toggle_comments"
+C-_ = "toggle_comments"
+del = ["delete_selection_noyank", "normal_mode"]
+backspace = ["delete_selection_noyank", "normal_mode"]
+
+[keys.insert]
+C-s = ":w"
+C-z = ["normal_mode", "undo"]
+C-S-z = ["normal_mode", "redo"]
+C-y = ["normal_mode", "redo"]
+C-a = ["normal_mode", "select_all"]
+C-c = "yank_to_clipboard"
+"C-/" = "toggle_comments"
+C-_ = "toggle_comments"
+C-f = ["normal_mode", "search"]
+C-S-f = ["normal_mode", "global_search"]
+
+[editor.whitespace.render]
+nbsp = "all"
